@@ -1,1 +1,1 @@
-Google Chat: WRC - Tech Users Group
+Google Chat: [WRC - Tech Users Group](https://chat.google.com)
