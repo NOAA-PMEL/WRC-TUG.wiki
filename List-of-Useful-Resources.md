@@ -12,7 +12,7 @@
 - [NetBeans](https://netbeans.org/)
 
 ### Python
-- PyCharm
+- [PyCharm](https://www.jetbrains.com/pycharm/)
 
 ### Scientific
 - [Spyder](https://www.spyder-ide.org) Interactive Scientific Programming Environment for Python
