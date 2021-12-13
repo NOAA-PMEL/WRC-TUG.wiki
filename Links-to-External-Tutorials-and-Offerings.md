@@ -1,0 +1,1 @@
+Short (free and drop-in courses from EUMETSat) - https://training.eumetsat.int/course/index.php?categoryid=97
